@@ -1,0 +1,15 @@
+# PlatformIO build output
+.pio/
+*/.pio/
+
+# Editor / IDE
+.vscode/
+*/.vscode/
+.idea/
+
+# SolidWorks lock files
+~$*
+
+# OS cruft
+Thumbs.db
+.DS_Store
